@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.4](https://github.com/coinjar/bsb/compare/v1.5.3...v1.5.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* Update BSB Database ([#148](https://github.com/coinjar/bsb/issues/148)) ([91159fe](https://github.com/coinjar/bsb/commit/91159fed891597f0c1406b643c75ee2a8ac22ead))
+
 ## [1.5.3](https://github.com/coinjar/bsb/compare/v1.5.2...v1.5.3) (2026-11-04)
 
 
